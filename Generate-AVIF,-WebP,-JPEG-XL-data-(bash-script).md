@@ -1,3 +1,5 @@
+_The recommended way of generating image codec performance data to be displayed with Codec-Compare is using https://github.com/webmproject/codec-compare. This is an alternative solution for legacy and demo purposes._
+
 The bash script below can be used to generate encoded images, decoded images and JSON batches to be displayed by Codec-Compare for the codec implementations [libavif](https://github.com/AOMediaCodec/libavif), [libwebp](https://chromium.googlesource.com/webm/libwebp) and [libjxl](https://github.com/libjxl/libjxl). Unix only.
 
 Instructions:
